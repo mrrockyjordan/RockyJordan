@@ -8,7 +8,7 @@
 @media(max-width:600px){.track-page .page-content>div[style*="grid"]{grid-template-columns:1fr!important}.track-page .page-content>div[style*="grid"]>img{max-width:280px}.track-page .page-content{padding:45px 6%}.track-page .lyric-line{font-size:19px}.hero .button{font-size:13px;padding:17px 15px}.hero-foot{bottom:18px}.connect h2{font-size:clamp(72px,22vw,90px)}}
 
 /* Junoon release and featured artist portrait */
-.hero-photo img[src$="rocky-jordan-mic.jpg"]{object-position:55% 38%}
+.hero-photo img[src$="rocky-jordan-mic.jpg"]{object-position:55% 76%}
 .junoon-track img{object-fit:contain;background:#17120f}
 .junoon-lyrics{max-width:880px;margin-inline:auto}
 .junoon-lyrics>.eyebrow{margin:28px 0 4px}
@@ -19,6 +19,7 @@
 .junoon-stanza{margin:22px 0 30px}
 .junoon-stanza h3{font-size:23px;margin:0 0 5px}
 .junoon-stanza p{margin:0}
-@media(max-width:700px){.hero-photo img[src$="rocky-jordan-mic.jpg"]{object-position:60% 40%}}
+@media(max-width:700px){.hero-photo img[src$="rocky-jordan-mic.jpg"]{object-position:88% 70%;opacity:.73}}
 /* Keep the artist name within narrow screens even when the webfont is unavailable. */
 @media(max-width:700px){.hero h1{font-size:clamp(52px,20vw,140px)}}
+@media(min-width:701px){.hero-photo:has(img[src$="rocky-jordan-mic.jpg"]){max-width:900px;margin-left:auto;mask-image:linear-gradient(to right,transparent,#000 18%)}}
