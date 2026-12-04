@@ -6,3 +6,19 @@
 .signature{border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}.signature blockquote{font-size:clamp(32px,4.5vw,68px);margin:28px 0}.signature blockquote em{color:var(--red)}.signature-meaning{font-size:16px;color:var(--muted);margin-top:25px}.upcoming{display:grid;grid-template-columns:1.2fr .8fr;gap:8%;align-items:center}.upcoming h2{font-size:clamp(48px,7vw,100px);margin:25px 0}.upcoming img{max-width:440px;justify-self:end}.release-date{font-size:24px;letter-spacing:2px;margin-bottom:15px}.upcoming .button{margin-top:30px}@media(max-width:700px){.upcoming{grid-template-columns:1fr;gap:35px}.upcoming img{justify-self:start;width:100%;max-width:440px}.upcoming h2{font-size:clamp(44px,12vw,80px)}.signature-meaning{font-size:14px}.signature blockquote{font-size:clamp(30px,7vw,45px)}}
 .track-page header nav{position:static;height:auto;background:none;border:0;padding:0;backdrop-filter:none}.track-page .page-content{max-width:1100px;padding:65px 6%;margin:auto}.track-page .page-content>div[style*="grid"]{grid-template-columns:minmax(170px,32%) 1fr!important;gap:35px!important}.track-page .page-content>div[style*="grid"]>img{width:100%!important;border-radius:0!important}.track-page .page-content h1{font-family:'Barlow Condensed',Impact,sans-serif!important;font-size:clamp(45px,6vw,80px)!important;letter-spacing:0!important}.track-page .page-content h2{font-family:'Barlow Condensed',Impact,sans-serif!important;font-size:36px!important}.track-page .page-content p{font-size:16px!important;color:#b9b6b0!important}.track-page .page-content>div{max-width:none!important}.track-page .lyric-line{font-size:21px;color:var(--paper);line-height:1.7}.track-page .lyric-trans{font-size:16px;color:#b9b6b0;line-height:1.7}.track-page .lyric-break{margin:25px 0}.track-page .btn-pill{border-radius:0;font-size:14px}.track-page .song-meta{display:flex;gap:12px;flex-wrap:wrap}.track-page .back{display:inline-block;margin-bottom:30px;color:var(--red)}.track-page #awards{padding-top:70px}.track-page .award{border-radius:0}.track-page .aname{font-size:16px}.track-page footer{position:static}.track-page .lyric-line::selection{background:var(--red);color:#111}
 @media(max-width:600px){.track-page .page-content>div[style*="grid"]{grid-template-columns:1fr!important}.track-page .page-content>div[style*="grid"]>img{max-width:280px}.track-page .page-content{padding:45px 6%}.track-page .lyric-line{font-size:19px}.hero .button{font-size:13px;padding:17px 15px}.hero-foot{bottom:18px}.connect h2{font-size:clamp(72px,22vw,90px)}}
+
+/* Junoon release and featured artist portrait */
+.hero-photo img[src$="rocky-jordan-mic.jpg"]{object-position:55% 38%}
+.junoon-track img{object-fit:contain;background:#17120f}
+.junoon-lyrics{max-width:880px;margin-inline:auto}
+.junoon-lyrics>.eyebrow{margin:28px 0 4px}
+.junoon-lyrics h1{font-size:clamp(72px,13vw,145px);line-height:.9;margin:12px 0}
+.junoon-lyrics h2{font-size:clamp(42px,8vw,70px);margin:42px 0 0}
+.junoon-film{display:block;max-width:760px}
+.junoon-film img{width:100%;height:auto}
+.junoon-stanza{margin:22px 0 30px}
+.junoon-stanza h3{font-size:23px;margin:0 0 5px}
+.junoon-stanza p{margin:0}
+@media(max-width:700px){.hero-photo img[src$="rocky-jordan-mic.jpg"]{object-position:60% 40%}}
+/* Keep the artist name within narrow screens even when the webfont is unavailable. */
+@media(max-width:700px){.hero h1{font-size:clamp(52px,20vw,140px)}}
